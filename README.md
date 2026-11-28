@@ -33,6 +33,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Manas-codezz/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/Manas-codezz/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Manas-codezz/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3099-harshad-number](https://github.com/Manas-codezz/Leetcode/tree/master/3099-harshad-number) |
 ## Counting
 |  |
 | ------- |
