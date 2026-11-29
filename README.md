@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Manas-codezz/Leetcode/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/Manas-codezz/Leetcode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/Manas-codezz/Leetcode/tree/master/0066-plus-one) |
+| [0088-merge-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Manas-codezz/Leetcode/tree/master/0136-single-number) |
 | [0485-max-consecutive-ones](https://github.com/Manas-codezz/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Manas-codezz/Leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -54,6 +55,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Manas-codezz/Leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Manas-codezz/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
@@ -80,4 +82,8 @@
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Manas-codezz/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
