@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Manas-codezz/Leetcode/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/Manas-codezz/Leetcode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/Manas-codezz/Leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0088-merge-sorted-array) |
@@ -89,6 +90,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0905-sort-array-by-parity](https://github.com/Manas-codezz/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
