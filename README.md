@@ -23,6 +23,7 @@
 | [1929-concatenation-of-array](https://github.com/Manas-codezz/Leetcode/tree/master/1929-concatenation-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Manas-codezz/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Manas-codezz/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/Manas-codezz/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2942-find-words-containing-character](https://github.com/Manas-codezz/Leetcode/tree/master/2942-find-words-containing-character) |
 ## Hash Table
 |  |
@@ -65,6 +66,7 @@
 | [0905-sort-array-by-parity](https://github.com/Manas-codezz/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Manas-codezz/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/Manas-codezz/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Counting Sort
 |  |
 | ------- |
@@ -97,10 +99,12 @@
 | [0455-assign-cookies](https://github.com/Manas-codezz/Leetcode/tree/master/0455-assign-cookies) |
 | [0905-sort-array-by-parity](https://github.com/Manas-codezz/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/Manas-codezz/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Greedy
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Manas-codezz/Leetcode/tree/master/0455-assign-cookies) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/Manas-codezz/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Quicksort
 |  |
 | ------- |
