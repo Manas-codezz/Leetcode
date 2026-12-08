@@ -10,6 +10,7 @@
 | [0066-plus-one](https://github.com/Manas-codezz/Leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Manas-codezz/Leetcode/tree/master/0136-single-number) |
+| [0455-assign-cookies](https://github.com/Manas-codezz/Leetcode/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/Manas-codezz/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Manas-codezz/Leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0905-sort-array-by-parity](https://github.com/Manas-codezz/Leetcode/tree/master/0905-sort-array-by-parity) |
@@ -59,6 +60,7 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0455-assign-cookies](https://github.com/Manas-codezz/Leetcode/tree/master/0455-assign-cookies) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Manas-codezz/Leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0905-sort-array-by-parity](https://github.com/Manas-codezz/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -92,6 +94,15 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0455-assign-cookies](https://github.com/Manas-codezz/Leetcode/tree/master/0455-assign-cookies) |
 | [0905-sort-array-by-parity](https://github.com/Manas-codezz/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/Manas-codezz/Leetcode/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/Manas-codezz/Leetcode/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
