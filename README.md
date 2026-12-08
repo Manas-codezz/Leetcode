@@ -25,6 +25,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Manas-codezz/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Manas-codezz/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2942-find-words-containing-character](https://github.com/Manas-codezz/Leetcode/tree/master/2942-find-words-containing-character) |
+| [3151-special-array-i](https://github.com/Manas-codezz/Leetcode/tree/master/3151-special-array-i) |
 ## Hash Table
 |  |
 | ------- |
