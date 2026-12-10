@@ -37,6 +37,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/Manas-codezz/Leetcode/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Manas-codezz/Leetcode/tree/master/0066-plus-one) |
+| [0258-add-digits](https://github.com/Manas-codezz/Leetcode/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/Manas-codezz/Leetcode/tree/master/0326-power-of-three) |
 | [0507-perfect-number](https://github.com/Manas-codezz/Leetcode/tree/master/0507-perfect-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Manas-codezz/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -51,6 +52,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Manas-codezz/Leetcode/tree/master/0258-add-digits) |
 | [1920-build-array-from-permutation](https://github.com/Manas-codezz/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Manas-codezz/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Manas-codezz/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -85,6 +87,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Manas-codezz/Leetcode/tree/master/0258-add-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Manas-codezz/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Euclidean Algorithm
 |  |
