@@ -8,6 +8,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/Manas-codezz/Leetcode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/Manas-codezz/Leetcode/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/Manas-codezz/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Manas-codezz/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Manas-codezz/Leetcode/tree/master/0136-single-number) |
@@ -67,6 +68,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Manas-codezz/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0455-assign-cookies](https://github.com/Manas-codezz/Leetcode/tree/master/0455-assign-cookies) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Manas-codezz/Leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -103,6 +105,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/Manas-codezz/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/Manas-codezz/Leetcode/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/Manas-codezz/Leetcode/tree/master/0455-assign-cookies) |
@@ -117,6 +120,7 @@
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Manas-codezz/Leetcode/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/Manas-codezz/Leetcode/tree/master/0455-assign-cookies) |
 ## Recursion
 |  |
@@ -126,4 +130,8 @@
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Manas-codezz/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Manas-codezz/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
