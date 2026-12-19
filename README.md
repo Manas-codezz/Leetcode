@@ -62,6 +62,7 @@
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Manas-codezz/Leetcode/tree/master/0125-valid-palindrome) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Manas-codezz/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Manas-codezz/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2942-find-words-containing-character](https://github.com/Manas-codezz/Leetcode/tree/master/2942-find-words-containing-character) |
@@ -107,6 +108,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/Manas-codezz/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/Manas-codezz/Leetcode/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/Manas-codezz/Leetcode/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/Manas-codezz/Leetcode/tree/master/0455-assign-cookies) |
 | [0905-sort-array-by-parity](https://github.com/Manas-codezz/Leetcode/tree/master/0905-sort-array-by-parity) |
