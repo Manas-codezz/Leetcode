@@ -59,6 +59,7 @@
 | [1920-build-array-from-permutation](https://github.com/Manas-codezz/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Manas-codezz/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Manas-codezz/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [3174-clear-digits](https://github.com/Manas-codezz/Leetcode/tree/master/3174-clear-digits) |
 ## String
 |  |
 | ------- |
@@ -66,6 +67,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Manas-codezz/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Manas-codezz/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2942-find-words-containing-character](https://github.com/Manas-codezz/Leetcode/tree/master/2942-find-words-containing-character) |
+| [3174-clear-digits](https://github.com/Manas-codezz/Leetcode/tree/master/3174-clear-digits) |
 ## Sorting
 |  |
 | ------- |
@@ -136,4 +138,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Manas-codezz/Leetcode/tree/master/0075-sort-colors) |
+## Stack
+|  |
+| ------- |
+| [3174-clear-digits](https://github.com/Manas-codezz/Leetcode/tree/master/3174-clear-digits) |
 <!---LeetCode Topics End-->
