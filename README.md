@@ -33,6 +33,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Manas-codezz/Leetcode/tree/master/0001-two-sum) |
+| [0242-valid-anagram](https://github.com/Manas-codezz/Leetcode/tree/master/0242-valid-anagram) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Manas-codezz/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Manas-codezz/Leetcode/tree/master/1512-number-of-good-pairs) |
 ## Math
@@ -65,6 +66,7 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Manas-codezz/Leetcode/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/Manas-codezz/Leetcode/tree/master/0242-valid-anagram) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Manas-codezz/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Manas-codezz/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2390-removing-stars-from-a-string](https://github.com/Manas-codezz/Leetcode/tree/master/2390-removing-stars-from-a-string) |
@@ -75,6 +77,7 @@
 | ------- |
 | [0075-sort-colors](https://github.com/Manas-codezz/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Manas-codezz/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0242-valid-anagram](https://github.com/Manas-codezz/Leetcode/tree/master/0242-valid-anagram) |
 | [0455-assign-cookies](https://github.com/Manas-codezz/Leetcode/tree/master/0455-assign-cookies) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Manas-codezz/Leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0905-sort-array-by-parity](https://github.com/Manas-codezz/Leetcode/tree/master/0905-sort-array-by-parity) |
